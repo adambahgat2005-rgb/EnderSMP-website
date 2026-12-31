@@ -36,6 +36,7 @@
 <div class="field"><label for="fullName">Full name *</label><input id="fullName" name="fullName" autocomplete="name" maxlength="100" required placeholder="First and last name"></div>
 <div class="field"><label for="minecraftUsername">Minecraft username *</label><input id="minecraftUsername" name="minecraftUsername" maxlength="16" required placeholder="Your in-game name"></div>
 <div class="field"><label for="discordUsername">Discord username *</label><input id="discordUsername" name="discordUsername" maxlength="40" required placeholder="Your Discord username"></div>
+<div class="field full"><label for="discordUserId">Discord User ID *</label><input id="discordUserId" name="discordUserId" inputmode="numeric" autocomplete="off" maxlength="20" pattern="[0-9]{17,20}" required placeholder="Example: 123456789012345678"><span class="hint">How to find it: Open Discord → User Settings → Advanced → turn on Developer Mode. Then open your profile (tap your avatar/name), choose the ⋯ menu, and tap Copy User ID. Paste the number here. Do not enter your password or a verification code.</span></div>
 <div class="field full"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required placeholder="you@example.com"></div>
 <div class="field full"><label for="userNotes">User Notes</label><textarea id="userNotes" name="userNotes" maxlength="1500" placeholder="Write anything you'd like the owner to know. This field is optional."></textarea><span class="hint">Optional. Maximum 1,500 characters.</span></div>
 </div>
@@ -54,6 +55,7 @@ form.addEventListener("submit",async event=>{
   fullName:document.getElementById("fullName").value.trim(),
   minecraftUsername:document.getElementById("minecraftUsername").value.trim(),
   discordUsername:document.getElementById("discordUsername").value.trim(),
+  discordUserId:document.getElementById("discordUserId").value.trim(),
   email:document.getElementById("email").value.trim(),
   userNotes:document.getElementById("userNotes").value.trim(),
   agreed:document.getElementById("agreed").checked
